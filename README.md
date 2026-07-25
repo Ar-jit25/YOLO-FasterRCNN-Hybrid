@@ -47,17 +47,7 @@ The project went through **two design iterations**:
 
 ---
 
-## 📁 Repository Contents
 
-| File | Description |
-|---|---|
-| `notebook_baseline.ipynb` | Initial implementation — YOLOv8 + Faster R-CNN (ResNet-50 FPN), crop-refinement hybrid, evaluated on VOC 2012 only. |
-| `notebook_improved.ipynb` | Final implementation — YOLOv11, MobileNetV3-FPN backbone option, fine-tuned ROI head, agreement-fusion hybrid, evaluated on both VOC 2012 and COCO 2017, with ablation studies. |
-| `plots/` | Exported comparison charts (accuracy, speed, ablation heatmaps, PR curves). |
-| `results/*.csv` | Exported metrics tables for all three models. |
-| `report/` | Final written report (methodology, results, limitations, conclusion). |
-
----
 
 ## 📊 Datasets
 
@@ -136,18 +126,7 @@ For each model (YOLO, Faster R-CNN, Hybrid):
 | **Medical Imaging** | ✅ Hybrid excels — fewer false negatives is critical |
 | **Retail Analytics** | ✅ Hybrid good — moderate speed with high precision needed |
 
----
 
-## 👥 Team Contributions
-
-| Member | Responsibilities |
-|---|---|
-| **Member 1 — YOLO & Data Pipeline** | Dataset preparation (VOC/COCO loading & preprocessing), YOLO branch integration and weight handling, standalone YOLO experiments, YOLO metrics (mAP, inference time, FPS, FP/FN), sample YOLO detection visualizations. |
-| **Member 2 — Faster R-CNN & Baseline Evaluation** | Faster R-CNN branch integration, standalone Faster R-CNN experiments, class mapping/threshold/evaluation-consistency checks, Faster R-CNN metrics and stage timings, sample detection visualizations for comparison. |
-| **Member 3 — Hybrid Model Design & Optimization** | Hybrid architecture implementation (initial crop-refinement version and final agreement-fusion version), fusion/NMS/IoU/score-threshold tuning and fallback logic, hybrid ablation studies, comparison and explanation of why the redesign improved results. |
-| **Member 4 — Results, Plots, CSV & Final Report** | Comparison plots for all three models, CSV export and experiment output organization, methodology/architecture/results/limitations/conclusion writeup, real-world applications & discussion section, final report and presentation formatting. |
-
-All four members jointly reviewed the final metrics, report, plots, and code repository before submission.
 
 ---
 
